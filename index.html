@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Equation Garden</title>
+  <meta name="description" content="Learn math by growing generative art: fractals, strange attractors, Lissajous figures and spirals from your own formulas." />
+  <meta name="color-scheme" content="dark" />
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="topbar">
+    <a class="brand" href="#/studio" aria-label="Equation Garden, studio">
+      <svg class="brand-mark" viewBox="0 0 32 32" aria-hidden="true"><path d="M16 29c0-8 0-12 0-16M16 13c-5 0-9-3-9-8 5 0 9 3 9 8zm0 4c4 0 8-2 8-7-4 0-8 2-8 7z" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+      <span>Equation Garden</span>
+    </a>
+    <nav class="nav" aria-label="Main">
+      <a href="#/studio" data-route="studio">Studio</a>
+      <a href="#/learn" data-route="learn">Learn</a>
+      <a href="#/maker" data-route="maker">Maker</a>
+      <a href="#/gallery" data-route="gallery">Gallery</a>
+      <a href="#/garden" data-route="garden">My garden</a>
+    </nav>
+    <div id="account" class="account"></div>
+  </header>
+
+  <main id="main">
+    <div id="workspace" class="workspace">
+      <aside id="side" class="side" aria-label="Controls">
+        <div id="side-studio"></div>
+        <div id="side-learn" hidden></div>
+        <div id="side-maker" hidden></div>
+      </aside>
+      <div id="stage" class="stage"></div>
+    </div>
+    <section id="page" class="page" hidden></section>
+  </main>
+
+  <noscript><p class="notice">Equation Garden needs JavaScript and WebGL to grow art.</p></noscript>
+  <script type="module" src="/src/main.js"></script>
+</body>
+</html>

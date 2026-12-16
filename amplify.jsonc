@@ -1,0 +1,20 @@
+{
+  "name": "equation-garden",
+  "env": {
+    "production": {},
+    "preview": {}
+  },
+  "deploy": {
+    "install": "npm ci",
+    "build": "npm run build",
+    "output_directory": "dist"
+  },
+  "backend": {
+    "auth": {
+      "appName": "Equation Garden",
+      "emailAndPassword": {
+        "enabled": true
+      }
+    }
+  }
+}
